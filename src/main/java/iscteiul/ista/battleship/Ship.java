@@ -54,7 +54,7 @@ public abstract class Ship implements IShip {
     private String category;
     private Compass bearing;
     private IPosition pos;
-    protected List positions;
+    protected List<IPosition> positions;
 
     /**
      * Construtor base para inicializar os atributos comuns de um navio.
@@ -88,7 +88,7 @@ public abstract class Ship implements IShip {
      *
      * @return Uma lista de coordenadas (IPosition) ocupadas pelo navio.
      */
-    public List getPositions() {
+    public List<IPosition> getPositions() {
         return positions;
     }
 
@@ -207,7 +207,7 @@ public abstract class Ship implements IShip {
     public boolean tooCloseTo(IShip other) {
         assert other != null;
 
-        Iterator otherPos = other.getPositions().iterator();
+        Iterator<IPosition> otherPos = other.getPositions().iterator();
         while (otherPos.hasNext())
             if (tooCloseTo(otherPos.next()))
                 return true;

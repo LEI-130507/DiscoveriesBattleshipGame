@@ -23,7 +23,7 @@ public interface IFleet {
      *
      * @return Uma lista contendo os navios da frota.
      */
-    List getShips();
+    List<IShip> getShips();
 
     /**
      * Adiciona um novo navio à frota.
@@ -41,7 +41,7 @@ public interface IFleet {
      * @param category A categoria de navios a pesquisar.
      * @return Uma lista contendo os navios da categoria especificada.
      */
-    List getShipsLike(String category);
+    List<IShip> getShipsLike(String category);
 
     /**
      * Obtém todos os navios da frota que ainda estão a flutuar (ou seja, que não foram afundados).

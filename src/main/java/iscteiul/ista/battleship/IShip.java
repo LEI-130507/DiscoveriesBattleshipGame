@@ -28,7 +28,7 @@ public interface IShip {
      *
      * @return Uma lista contendo as posições ocupadas pelo navio.
      */
-    List getPositions();
+    List<IPosition> getPositions();
 
     /**
      * Obtém a posição de referência (geralmente a posição inicial ou âncora) do navio.
