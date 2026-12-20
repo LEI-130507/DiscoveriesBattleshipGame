@@ -1,3 +1,15 @@
+## Docker & CI/CD
+
+This project is containerized with Docker and automatically built and published to Docker Hub on every push to `main` via GitHub Actions (`.github/workflows/docker-publish.yml`).
+
+- **Docker Hub:** [joaovalerio45/battleship-game](https://hub.docker.com/r/joaovalerio45/battleship-game)
+- **Image:** `joaovalerio45/battleship-game:latest`
+
+### Run from Docker Hub
+bash
+docker pull joaovalerio45/battleship-game:latest
+docker run --rm -it joaovalerio45/battleship-game:latest
+
 # Discoveries Battleship Game
 
 Projeto desenvolvido no âmbito da unidade curricular de **Engenharia de Software** (2026/2027) no Iscte - Instituto Universitário de Lisboa.
